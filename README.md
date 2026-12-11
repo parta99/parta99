@@ -3,7 +3,9 @@
 
 <p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;AI+Enthusiast;Always+Learning+Something+New!" alt="Typing SVG" /> </p>
 
-<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=parta99&show_icons=true&theme=tokyonight&hide_border=true" height="165" />   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parta99&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p>
+<!-- <p align="center">   
+<img src="https://github-readme-stats.vercel.app/api?username=parta99&show_icons=true&theme=tokyonight&hide_border=true" height="165" />   
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parta99&layout=compact&theme=tokyonight&hide_border=true" height="165" /> </p> -->
 
 🐍 My GitHub Contributions
 
