@@ -27,9 +27,10 @@
 
 <p align="center">   <a href="https://www.linkedin.com/in/gede-juniada/">     <img src="https://img.shields.io/badge/LinkedIn-Gede%20Juniada-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />   </a>   <a href="https://twitter.com/djna911">     <img src="https://img.shields.io/badge/Twitter-djna911-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter" />   </a>   <a href="https://www.instagram.com/djna911/">     <img src="https://img.shields.io/badge/Instagram-djna911-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" />   </a> </p>
 
+<p align="center">   <a href="https://www.linkedin.com/in/gede-juniada/">     <img src="https://camo.githubusercontent.com/acd58fd3be5167d87b179dce44dc877feb57f12f51a96eceb1a2c788d82a28a2/68747470733a2f2f666c61742e62616467656e2e6e65742f62616467652f6c696e6b6564696e2f676564652d6a756e696164612f6379616e" alt="LinkedIn" />   </a>   <a href="https://twitter.com/djna911">     <img src="https://camo.githubusercontent.com/c8ab93a6829e340409aa88a7c13c1cb98c4ed4989700c280ee15fe826d3cc9b3/68747470733a2f2f666c61742e62616467656e2e6e65742f62616467652f69636f6e2f747769747465723f69636f6e3d74776974746572266c6162656c" alt="Twitter" />   </a>   <a href="https://www.instagram.com/djna911/">     <img src="https://camo.githubusercontent.com/4a96015005d2cb7c9fcb4ddc15b0076b9b5e3b178fab95abd6ae486a82967372/68747470733a2f2f666c61742e62616467656e2e6e65742f62616467652f696e7374616772616d2f40646a6e613931312f70696e6b" alt="Instagram" />   </a> </p>
 ---
 
-### 👨‍💻 About Me
+<!-- ### 👨‍💻 About Me
 - 👋 Hi, I’m @parta99
 - 👀 I’m interested in AI
 - 🌱 I’m currently learning 
@@ -38,7 +39,7 @@
 ✨
 [![LinkedIn](https://flat.badgen.net/badge/linkedin/gede-juniada/cyan)](https://www.linkedin.com/in/gede-juniada/)
 [![Twitter](https://flat.badgen.net/badge/icon/twitter?icon=twitter&label)](https://twitter.com/@djna911)
-[![Instagram](https://flat.badgen.net/badge/instagram/@djna911/pink)](https://www.instagram.com/djna911/)
+[![Instagram](https://flat.badgen.net/badge/instagram/@djna911/pink)](https://www.instagram.com/djna911/) -->
 
 <!---
 parta99/parta99 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
