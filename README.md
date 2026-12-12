@@ -18,6 +18,15 @@
   <img src="https://raw.githubusercontent.com/parta99/parta99/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
+📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=parta99&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
+
+🛠️ Technologies & Tools
+
+<p align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,python,php,nodejs,react,mysql,git,github,vscode" alt="Technologies and Tools" /> </p>
 ---
 
 ### 🌐 3D Contribution Graph
@@ -31,17 +40,6 @@
 </p>
 
 ---
-
-📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=parta99&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
-</p>
-
-🛠️ Technologies & Tools
-
-<p align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,python,php,nodejs,react,mysql,git,github,vscode" alt="Technologies and Tools" /> </p>
-
 🌐 Connect With Me
 
 <p align="center">   <a href="https://www.linkedin.com/in/gede-juniada/">     <img src="https://img.shields.io/badge/LinkedIn-Gede%20Juniada-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />   </a>   
