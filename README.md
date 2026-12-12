@@ -30,7 +30,9 @@
 
 🌐 Connect With Me
 
-<p align="center">   <a href="https://www.linkedin.com/in/gede-juniada/">     <img src="https://img.shields.io/badge/LinkedIn-Gede%20Juniada-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />   </a>   <a href="https://twitter.com/djna911">     <img src="https://img.shields.io/badge/Twitter-djna911-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter" />   </a>   <a href="https://www.instagram.com/djna911/">     <img src="https://img.shields.io/badge/Instagram-djna911-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" />   </a> </p>
+<p align="center">   <a href="https://www.linkedin.com/in/gede-juniada/">     <img src="https://img.shields.io/badge/LinkedIn-Gede%20Juniada-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />   </a>   
+<!-- <a href="https://twitter.com/djna911">     <img src="https://img.shields.io/badge/Twitter-djna911-1DA1F2?style=for-the-badge&logo=twitter" alt="Twitter" />   </a>    -->
+<a href="https://www.instagram.com/djna911/">     <img src="https://img.shields.io/badge/Instagram-djna911-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" />   </a> </p>
 
 ---
 
