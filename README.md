@@ -22,11 +22,6 @@
 
 ### 🌐 3D Contribution Graph
 
-<!-- <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg"
-       alt="3D GitHub Contribution Graph"
-       width="100%" />
-</p> -->
 <p align="center">
   <img
     src="./profile-3d-contrib/profile-night-rainbow.svg"
