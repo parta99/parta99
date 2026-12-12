@@ -18,6 +18,18 @@
   <img src="https://raw.githubusercontent.com/parta99/parta99/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
+---
+
+### 🌐 3D Contribution Graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg"
+       alt="3D GitHub Contribution Graph"
+       width="100%" />
+</p>
+
+---
+
 📊 GitHub Activity
 
 <p align="center">
