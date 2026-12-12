@@ -27,7 +27,6 @@
 🛠️ Technologies & Tools
 
 <p align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,python,php,nodejs,react,mysql,git,github,vscode" alt="Technologies and Tools" /> </p>
----
 
 ### 🌐 3D Contribution Graph
 
