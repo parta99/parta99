@@ -28,6 +28,8 @@
 
 <p align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,python,php,nodejs,react,mysql,git,github,vscode" alt="Technologies and Tools" /> </p>
 
+---
+
 ### 🌐 3D Contribution Graph
 
 <p align="center">
@@ -39,6 +41,9 @@
 </p>
 
 ---
+
+---
+
 🌐 Connect With Me
 
 <p align="center">   <a href="https://www.linkedin.com/in/gede-juniada/">     <img src="https://img.shields.io/badge/LinkedIn-Gede%20Juniada-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />   </a>   
