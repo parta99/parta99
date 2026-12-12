@@ -18,6 +18,7 @@
   <img src="https://raw.githubusercontent.com/parta99/parta99/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
 
+---
 📊 GitHub Activity
 
 <p align="center">
@@ -39,8 +40,6 @@
     width="100%"
   />
 </p>
-
----
 
 ---
 
